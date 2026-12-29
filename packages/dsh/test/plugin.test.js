@@ -2510,7 +2510,7 @@ describe('bundle', () => {
       expect(pubPkg.icon).toBe('./icon.svg');
       expect(pubPkg.dsh?.manifestVersion).toBe(1);
       expect(pubPkg.dsh?.bundle).toEqual({ patch: './cordis.patch.yml' });
-      expect(pubPkg.engines?.dsh).toBe('>=0.2.1-rc.3 <0.3.0-0');
+      expect(pubPkg.engines?.dsh).toBe('>=0.2.1-rc.3 <0.3.0-0 || >=0.4.0-rc.1 <0.5.0-0');
       expect(pubPkg.repository).toEqual({
         type: 'git',
         url: 'git+https://github.com/qianhaoq/dota2.ai.git',

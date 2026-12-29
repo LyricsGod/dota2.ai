@@ -40,8 +40,8 @@ dsh plugin --profile web update @qianhaoq/dsh-dota2ai
 
 ### CLI / Linux (`dsh web`)
 
-Needs Node 24.9 or newer and DSH **0.2.x (≥ 0.2.1-rc.3)**: verified on 0.2.1-rc.3 and 0.2.2-rc.5, which is
-npm's `latest`. DSH installs plugins with pnpm, so pnpm must be on your PATH.
+Needs Node 24.9 or newer and DSH **0.2.x (≥ 0.2.1-rc.3)** or **0.4.x (≥ 0.4.0-rc.1)**: verified on
+0.2.1-rc.3, 0.2.2-rc.5 (npm's `latest`) and 0.4.0-rc.1. DSH installs plugins with pnpm, so pnpm must be on your PATH.
 
 ```sh
 npm install -g pnpm @deepseek-ai/dsh@0.2.2-rc.5
@@ -167,7 +167,7 @@ DEEPSEEK_API_KEY=… node packages/dsh/scripts/live-review.mjs packages/dsh/dist
 dsh plugin --profile web update @qianhaoq/dsh-dota2ai
 ```
 
-**命令行安装（Linux / `dsh web`）**（需要 Node ≥ 24.9，DSH **0.2.x (≥ 0.2.1-rc.3)**，npm 上的 `latest` 是 0.2.2-rc.5；DSH 用 pnpm 装插件）：
+**命令行安装（Linux / `dsh web`）**（需要 Node ≥ 24.9，DSH **0.2.x (≥ 0.2.1-rc.3)** 或 **0.4.x (≥ 0.4.0-rc.1)**；已验证 0.2.1-rc.3、0.2.2-rc.5 与 0.4.0-rc.1；DSH 用 pnpm 装插件）：
 
 ```sh
 npm install -g pnpm @deepseek-ai/dsh@0.2.2-rc.5
